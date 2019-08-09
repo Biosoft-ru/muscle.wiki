@@ -2,11 +2,11 @@ Analysis of existing sources
 
 | Field          |Status*    | GEO      | SkeletalVis  | Comment                                              |
 |----------------|-----------|----------|--------------|------------------------------------------------------|
-|ID              |           |          |              |                                                      |
-|GSE             |           |ID        |ID            |                                                      |
-|PMID            |           |PMID,Citations|PMID      |                                                      |
-|Organism        |           |Organism  |Species       |                                                      |
-|Tissue          |           |          |Tissue        |                                                      |
+|ID              |+          |          |              |                                                      |
+|GSE             |+          |ID        |ID            |                                                      |
+|PMID            |+          |PMID,Citations|PMID      |                                                      |
+|Organism        |+          |Organism  |Species       |                                                      |
+|                |           |          |Tissue        |                                                      |
 |                |           |          |ExpType       |SkeletalViz: Disease, Exogenous, Tissue, Culture, ... |
 |                |           |          |Perturbation  |SkeletalViz: Rheumatoid arthritis, IL1B or TNF, hypoxia, ...|
 |                |           |          |Effect        |SkeletalViz: knockdown, overexpression                |
@@ -15,7 +15,7 @@ Analysis of existing sources
 |                |           |Platforms |platform      |may be several for one experiment                     |
 |Title           |           |Title     |Description   |                                                      |
 |Description     |           |Summary   |              |                                                      |
-|                |           |Overall design|          |                                                      |
+|Design          |           |Overall design|          |                                                      |
 |                |           |Status    |              |                                                      |
 |                |           |Web link  |              |                                                      |
 |                |           |Contributors|            |                                                      |
