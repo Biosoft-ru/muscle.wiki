@@ -10,12 +10,12 @@ Analysis of existing sources
 |                |           |          |ExpType       |SkeletalViz: Disease, Exogenous, Tissue, Culture, ... |
 |                |           |          |Perturbation  |SkeletalViz: Rheumatoid arthritis, IL1B or TNF, hypoxia, ...|
 |                |           |          |Effect        |SkeletalViz: knockdown, overexpression                |
-|Type            |           |Experimental type|Type   |rna-seq, CAGE, proteome                               |
+|Type            |+          |Experimental type|Type   |rna-seq, CAGE, proteome                               |
 |                |           |          |foldChangeOnly|                                                      |
 |                |           |Platforms |platform      |may be several for one experiment                     |
-|Title           |           |Title     |Description   |                                                      |
-|Description     |           |Summary   |              |                                                      |
-|Design          |           |Overall design|          |                                                      |
+|Title           |+          |Title     |Description   |                                                      |
+|Description     |+          |Summary   |              |                                                      |
+|Design          |+          |Overall design|          |                                                      |
 |                |           |Status    |              |                                                      |
 |                |           |Web link  |              |                                                      |
 |                |           |Contributors|            |                                                      |
