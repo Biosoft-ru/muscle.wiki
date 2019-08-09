@@ -4,19 +4,26 @@ Analysis of existing sources
 |----------------|-----------|----------|--------------|------------------------------------------------------|
 |ID              |           |          |              |                                                      |
 |GSE             |           |ID        |ID            |                                                      |
-|PMID            |           |          |PMID          |                                                      |
-|Species         |           |Organism  |Species       |                                                      |
+|PMID            |           |PMID,Citations|PMID      |                                                      |
+|Organism        |           |Organism  |Species       |                                                      |
 |Tissue          |           |          |Tissue        |                                                      |
-|                |           |          |ExpType       |                                                      |
-|                |           |          |Perturbation  |                                                      |
-|                |           |          |Effect        |                                                      |
-|Type            |           |          |Type          |rna-seq, CAGE, proteome                               |
+|                |           |          |ExpType       |SkeletalViz: Disease, Exogenous, Tissue, Culture, ... |
+|                |           |          |Perturbation  |SkeletalViz: Rheumatoid arthritis, IL1B or TNF, hypoxia, ...|
+|                |           |          |Effect        |SkeletalViz: knockdown, overexpression                |
+|Type            |           |Experimental type|Type   |rna-seq, CAGE, proteome                               |
 |                |           |          |foldChangeOnly|                                                      |
-|                |           |          |platform      |                                                      |
-|Title           |           |Title     |              |                                                      |
-|Description     ||          |Description   |                                                      |
-|                |           |          |              |                                                      |
-|                |           |          |              |                                                      |
+|                |           |Platforms |platform      |may be several for one experiment                     |
+|Title           |           |Title     |Description   |                                                      |
+|Description     |           |Summary   |              |                                                      |
+|                |           |Overall design|          |                                                      |
+|                |           |Status    |              |                                                      |
+|                |           |Web link  |              |                                                      |
+|                |           |Contributors|            |                                                      |
+|                |           |Contact   |              |                                                      |
+|                |           |Submissin date|          |                                                      |
+|                |           |Last update|             |                                                      |
+|                |           |Relations |              |BioProject, SRA                                       |
+|                |           |Supplementary files|     |                                                      |
 |                |           |          |              |                                                      |
 
 * table/view/operation
