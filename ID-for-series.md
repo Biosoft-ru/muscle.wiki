@@ -10,8 +10,8 @@ ID for series
 |6  |GSE123878 |human |45-59   |31-33      |26-28      |183-197  |       |
 |7  |GSE58387  |human |60-65   |21,22,25,26|29-33      |198-220  |the same conditions in GSE60591|
 |8  |GSE87748  |human |66-75   |34-35      |34         |221-240  |       |
-|9  |GSE141827 |rat   |76-96   |           |           |         |CAGE, U experiment, ebmargo|
-|10 |          |      |        |           |           |         |       |
+|9  |GSE141827 |rat   |76-96   |           |           |241-282  |CAGE, U experiment, ebmargo|
+|10 |GSE99963  |human |97-110  |           |           |283-310  |       |
 |   |          |      |        |           |           |         |       |
 |   |          |      |        |           |           |         |       |
 
